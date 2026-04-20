@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <title>Hogwarts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1>Hogwarts elever</h1>
+
+  <!-- filter -->
+  <div>
+    <button onclick="filterHouse('Gryffindor')">Gryffindor</button>
+    <button onclick="filterHouse('Slytherin')">Slytherin</button>
+    <button onclick="filterHouse('Ravenclaw')">Ravenclaw</button>
+    <button onclick="filterHouse('Hufflepuff')">Hufflepuff</button>
+    <button onclick="showAll()">Alle</button>
+  </div>
+
+  <!-- lag elev -->
+  <h2>Lag ny elev</h2>
+
+  <input id="name" type="text" placeholder="Navn">
+  <input id="age" type="number" placeholder="Alder">
+  <input id="house" type="text" placeholder="Hus">
+  <input id="wand" type="text" placeholder="Wand">
+
+  <button onclick="addStudent(event)">Legg til elev</button>
+
+  <!-- favoritter -->
+  <h2>Favoritter (maks 3)</h2>
+  <div id="favorites"></div>
+
+  <!-- elever -->
+  <div id="container"></div>
+
+  <!-- battle -->
+  <h2>Battle Game</h2>
+
+  <button onclick="startBattle()">Start kamp</button>
+  <button onclick="attackRound()">Angrip</button>
+
+  <p id="log"></p>
+  <div id="battle"></div>
+
+  <script defer src="app.js"></script>
+
+</body>
+</html>
